@@ -1,0 +1,6 @@
+# what api/index.py needs, vercel installs this for the python function
+Flask==3.1.3
+openai==3.71.0
+openpyxl==3.1.5
+pydantic==2.14.4
+pymupdf==2.2

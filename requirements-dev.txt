@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==9.2.0
+# lets `flask run` pick up OPENAI_API_KEY from .env
+python-dotenv==1.2.4
+# only scripts/make_samples.py uses it, to make the scanned invoice look scanned
+pillow==13.0.0
