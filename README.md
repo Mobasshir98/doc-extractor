@@ -2,8 +2,10 @@
 
 Upload an invoice, an insurance policy, a scan or a messy Excel member list and get clean, structured data back, with checks that flag what doesn't add up.
 
-- **Live demo:** coming soon
+- **Live demo:** https://mobasshir-doc-extractor.vercel.app (pick a sample or upload your own)
 - Every sample document in `public/samples` is made up. The scanned invoice has one wrong line on purpose.
+
+![Scanned invoice read and checked](docs/demo.jpg)
 
 - **extractor/**: Python. PyMuPDF reads PDFs, openpyxl reads Excel, Gemini fills Pydantic schemas through structured outputs, plain Python checks the result. The model is called with the OpenAI SDK, so the same code runs on OpenAI by setting `OPENAI_API_KEY` instead.
 - **api/**: Flask, three routes: `/api/extract`, `/api/export` (Excel download) and `/api/health`.
