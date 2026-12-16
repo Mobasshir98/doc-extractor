@@ -1,0 +1,123 @@
+{
+  "document_type": "invoice",
+  "summary": "Tax invoice for office supplies and installation services provided by Brightline Office Supplies Pvt. Ltd.",
+  "method": "text",
+  "pages": {
+    "total": 1,
+    "read": 1
+  },
+  "usage": {
+    "input_tokens": 842,
+    "output_tokens": 775
+  },
+  "data": {
+    "invoice_number": "BOS/2026-27/0412",
+    "invoice_date": "2026-12-04",
+    "due_date": "2027-01-03",
+    "currency": "INR",
+    "place_of_supply": "Rajasthan (08)",
+    "supplier": {
+      "name": "Brightline Office Supplies Pvt. Ltd.",
+      "address": "Plot 17, Industrial Area, Malviya Nagar, Jaipur 302017",
+      "gstin": "08AABCB1234F1Z8"
+    },
+    "buyer": {
+      "name": "Nimbus Cloud Pvt. Ltd.",
+      "address": "4th Floor, Tonk Road, Jaipur 302015",
+      "gstin": "08AACCN5678K1ZW"
+    },
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse set",
+        "hsn_sac": "8471",
+        "quantity": 12.0,
+        "unit_price": 2150.0,
+        "amount": 25800.0
+      },
+      {
+        "description": "24 inch IPS monitor",
+        "hsn_sac": "8528",
+        "quantity": 6.0,
+        "unit_price": 11900.0,
+        "amount": 71400.0
+      },
+      {
+        "description": "Aluminium laptop stand",
+        "hsn_sac": "7616",
+        "quantity": 12.0,
+        "unit_price": 1350.0,
+        "amount": 16200.0
+      },
+      {
+        "description": "USB-C docking station",
+        "hsn_sac": "8471",
+        "quantity": 6.0,
+        "unit_price": 6800.0,
+        "amount": 40800.0
+      },
+      {
+        "description": "Installation and setup",
+        "hsn_sac": "9987",
+        "quantity": 1.0,
+        "unit_price": 4500.0,
+        "amount": 4500.0
+      }
+    ],
+    "subtotal": 158700.0,
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate_percent": 9.0,
+        "amount": 14283.0
+      },
+      {
+        "name": "SGST",
+        "rate_percent": 9.0,
+        "amount": 14283.0
+      }
+    ],
+    "total": 187266.0,
+    "amount_in_words": "Rupees One Lakh Eighty Seven Thousand Two Hundred Sixty Six Only"
+  },
+  "checks": [
+    {
+      "level": "ok",
+      "field": "line_items",
+      "message": "All 5 line amounts match quantity × rate"
+    },
+    {
+      "level": "ok",
+      "field": "subtotal",
+      "message": "Line amounts add up to the subtotal (1,58,700)"
+    },
+    {
+      "level": "ok",
+      "field": "total",
+      "message": "Subtotal plus tax equals the total (1,87,266)"
+    },
+    {
+      "level": "ok",
+      "field": "supplier.gstin",
+      "message": "Supplier GSTIN 08AABCB1234F1Z8 is valid"
+    },
+    {
+      "level": "ok",
+      "field": "buyer.gstin",
+      "message": "Buyer GSTIN 08AACCN5678K1ZW is valid"
+    },
+    {
+      "level": "ok",
+      "field": "taxes",
+      "message": "CGST + SGST is right for a supply within one state"
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "time_ms": 3737,
+  "file": {
+    "name": "gst-invoice.pdf",
+    "kind": "pdf",
+    "mime": "application/pdf",
+    "bytes": 102279
+  },
+  "saved_at": "2026-12-16"
+}

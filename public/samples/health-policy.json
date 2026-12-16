@@ -1,0 +1,113 @@
+{
+  "document_type": "insurance_policy",
+  "summary": "Family floater health insurance policy schedule issued by Lotus Shield General Insurance Ltd.",
+  "method": "text",
+  "pages": {
+    "total": 2,
+    "read": 2
+  },
+  "usage": {
+    "input_tokens": 995,
+    "output_tokens": 701
+  },
+  "data": {
+    "insurer": "Lotus Shield General Insurance Ltd.",
+    "policy_number": "LS/HF/2026/0045821",
+    "product": "Family Floater Gold",
+    "policy_type": "Family floater health",
+    "policy_holder": "Rohan Mehta",
+    "start_date": "2026-11-15",
+    "end_date": "2027-11-14",
+    "sum_insured": 1000000.0,
+    "net_premium": 28450.0,
+    "tax_amount": 0.0,
+    "total_premium": 28450.0,
+    "nominee": "Priya Mehta (Spouse)",
+    "members": [
+      {
+        "name": "Rohan Mehta",
+        "relationship": "Self",
+        "gender": "Male",
+        "date_of_birth": "1988-06-18",
+        "age": 38
+      },
+      {
+        "name": "Priya Mehta",
+        "relationship": "Spouse",
+        "gender": "Female",
+        "date_of_birth": "1990-02-02",
+        "age": 36
+      },
+      {
+        "name": "Aarav Mehta",
+        "relationship": "Son",
+        "gender": "Male",
+        "date_of_birth": "2018-09-11",
+        "age": 8
+      },
+      {
+        "name": "Kavya Mehta",
+        "relationship": "Daughter",
+        "gender": "Female",
+        "date_of_birth": "2022-01-25",
+        "age": 4
+      }
+    ],
+    "benefits": [
+      {
+        "name": "In-patient hospitalisation",
+        "limit": "Up to sum insured"
+      },
+      {
+        "name": "Room rent",
+        "limit": "Single private room"
+      },
+      {
+        "name": "Pre and post hospitalisation",
+        "limit": "60 days / 180 days"
+      },
+      {
+        "name": "Day care procedures",
+        "limit": "All listed procedures"
+      },
+      {
+        "name": "Restoration of sum insured",
+        "limit": "100% once a year"
+      },
+      {
+        "name": "Co-payment",
+        "limit": "None"
+      },
+      {
+        "name": "Ambulance",
+        "limit": "INR 5,000 per hospitalisation"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "level": "ok",
+      "field": "end_date",
+      "message": "Policy period is 365 days"
+    },
+    {
+      "level": "ok",
+      "field": "total_premium",
+      "message": "Net premium plus tax equals the total (28,450)"
+    },
+    {
+      "level": "ok",
+      "field": "members",
+      "message": "All 4 insured members have a relationship and a date of birth"
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "time_ms": 6607,
+  "file": {
+    "name": "health-policy.pdf",
+    "kind": "pdf",
+    "mime": "application/pdf",
+    "bytes": 112692
+  },
+  "saved_at": "2026-12-16"
+}

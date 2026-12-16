@@ -1,0 +1,996 @@
+{
+  "document_type": "census",
+  "summary": "Member census, sheet “Census”",
+  "method": "sheet",
+  "pages": {
+    "total": 2,
+    "read": 1
+  },
+  "usage": {
+    "input_tokens": 945,
+    "output_tokens": 109
+  },
+  "data": {
+    "sheet": "Census",
+    "header_row": 4,
+    "columns": {
+      "employee_id": {
+        "letter": "B",
+        "header": "Emp Code"
+      },
+      "employee_name": {
+        "letter": "C",
+        "header": "Employee Name"
+      },
+      "member_name": {
+        "letter": "D",
+        "header": "Name of Member"
+      },
+      "relationship": {
+        "letter": "E",
+        "header": "Relation"
+      },
+      "date_of_birth": {
+        "letter": "F",
+        "header": "D.O.B"
+      },
+      "gender": {
+        "letter": "G",
+        "header": "Sex"
+      },
+      "sum_insured": {
+        "letter": "H",
+        "header": "Sum Insured (Rs)"
+      }
+    },
+    "members": [
+      {
+        "row": 5,
+        "employee_id": "AM1001",
+        "employee_name": "Vikram Singh",
+        "member_name": "Vikram Singh",
+        "relationship": "Self",
+        "date_of_birth": "1984-03-12",
+        "age": 42,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "SELF",
+          "date_of_birth": "1984-03-12",
+          "gender": "M",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 6,
+        "employee_id": "AM1001",
+        "employee_name": "Vikram Singh",
+        "member_name": "Sunita Singh",
+        "relationship": "Spouse",
+        "date_of_birth": "1987-07-21",
+        "age": 39,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Wife",
+          "date_of_birth": "21/07/1987",
+          "gender": "F",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 7,
+        "employee_id": "AM1001",
+        "employee_name": "Vikram Singh",
+        "member_name": "Arjun Singh",
+        "relationship": "Son",
+        "date_of_birth": "2012-08-05",
+        "age": 14,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Son",
+          "date_of_birth": "05-08-2012",
+          "gender": "M",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 8,
+        "employee_id": "AM1002",
+        "employee_name": "Neha Gupta",
+        "member_name": "Neha Gupta",
+        "relationship": "Self",
+        "date_of_birth": "1991-11-02",
+        "age": 35,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Employee",
+          "date_of_birth": "1991-11-02",
+          "gender": "Female",
+          "sum_insured": "3,00,000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 9,
+        "employee_id": "AM1002",
+        "employee_name": "Neha Gupta",
+        "member_name": "Rahul Gupta",
+        "relationship": "Spouse",
+        "date_of_birth": "1989-01-30",
+        "age": 37,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Husband",
+          "date_of_birth": "1989-01-30",
+          "gender": "Male",
+          "sum_insured": "3,00,000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 10,
+        "employee_id": "AM1003",
+        "employee_name": "Daniel Dsouza",
+        "member_name": "Daniel Dsouza",
+        "relationship": "Self",
+        "date_of_birth": "1993-02-14",
+        "age": 33,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Self",
+          "date_of_birth": "14-Feb-1993",
+          "gender": "m",
+          "sum_insured": "3L"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 11,
+        "employee_id": "AM1003",
+        "employee_name": "Daniel Dsouza",
+        "member_name": "Maria Dsouza",
+        "relationship": "Mother",
+        "date_of_birth": "1961-10-09",
+        "age": 65,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Mother",
+          "date_of_birth": "09/10/1961",
+          "gender": "f",
+          "sum_insured": "3L"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 12,
+        "employee_id": "AM1003",
+        "employee_name": "Daniel Dsouza",
+        "member_name": "Joseph Dsouza",
+        "relationship": "Father",
+        "date_of_birth": null,
+        "age": null,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Father",
+          "date_of_birth": null,
+          "gender": "M",
+          "sum_insured": "3L"
+        },
+        "issues": [
+          "Date of birth missing"
+        ],
+        "notes": []
+      },
+      {
+        "row": 13,
+        "employee_id": "AM1004",
+        "employee_name": "Meera Iyer",
+        "member_name": "Meera Iyer",
+        "relationship": "Self",
+        "date_of_birth": "1995-06-18",
+        "age": 31,
+        "gender": "Female",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "SELF",
+          "date_of_birth": "1995-06-18",
+          "gender": "F",
+          "sum_insured": "500000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 14,
+        "employee_id": "AM1004",
+        "employee_name": "Meera Iyer",
+        "member_name": "Karthik Iyer",
+        "relationship": null,
+        "date_of_birth": "1994-12-05",
+        "age": 32,
+        "gender": "Male",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Spose",
+          "date_of_birth": "1994-12-05",
+          "gender": "M",
+          "sum_insured": "500000"
+        },
+        "issues": [
+          "Unknown relationship “Spose”"
+        ],
+        "notes": []
+      },
+      {
+        "row": 16,
+        "employee_id": "AM1005",
+        "employee_name": "Arjun Patel",
+        "member_name": "Arjun Patel",
+        "relationship": "Self",
+        "date_of_birth": "1990-04-03",
+        "age": 36,
+        "gender": "Male",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Self",
+          "date_of_birth": "03/04/1990",
+          "gender": "Male",
+          "sum_insured": "5 Lakhs"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 17,
+        "employee_id": "AM1005",
+        "employee_name": "Arjun Patel",
+        "member_name": "Kavita Patel",
+        "relationship": "Spouse",
+        "date_of_birth": "1992-09-17",
+        "age": 34,
+        "gender": "Female",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Wife",
+          "date_of_birth": "17/09/1992",
+          "gender": "Female",
+          "sum_insured": "5 Lakhs"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 18,
+        "employee_id": "AM1005",
+        "employee_name": "Arjun Patel",
+        "member_name": "Ishaan Patel",
+        "relationship": "Son",
+        "date_of_birth": "2019-01-22",
+        "age": 7,
+        "gender": "Male",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Son",
+          "date_of_birth": "22/01/2019",
+          "gender": "Male",
+          "sum_insured": "5 Lakhs"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 19,
+        "employee_id": "AM1005",
+        "employee_name": "Arjun Patel",
+        "member_name": "Ira Patel",
+        "relationship": "Daughter",
+        "date_of_birth": "2022-06-08",
+        "age": 4,
+        "gender": "Female",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Daughter",
+          "date_of_birth": "08/06/2022",
+          "gender": "Female",
+          "sum_insured": "5 Lakhs"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 20,
+        "employee_id": "AM1005",
+        "employee_name": "Arjun Patel",
+        "member_name": "Ira Patel",
+        "relationship": "Daughter",
+        "date_of_birth": "2022-06-08",
+        "age": 4,
+        "gender": "Female",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Daughter",
+          "date_of_birth": "08/06/2022",
+          "gender": "Female",
+          "sum_insured": "5 Lakhs"
+        },
+        "issues": [
+          "Duplicate of row 19"
+        ],
+        "notes": []
+      },
+      {
+        "row": 21,
+        "employee_id": "AM1006",
+        "employee_name": "Sofia Lee",
+        "member_name": "Sofia Lee",
+        "relationship": "Self",
+        "date_of_birth": "1998-02-27",
+        "age": 28,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "self",
+          "date_of_birth": "1998-02-27",
+          "gender": "F",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 22,
+        "employee_id": "AM1007",
+        "employee_name": "Kabir Kapoor",
+        "member_name": "Kabir Kapoor",
+        "relationship": "Self",
+        "date_of_birth": "1987-05-11",
+        "age": 39,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "SELF",
+          "date_of_birth": "11.05.1987",
+          "gender": "M",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 23,
+        "employee_id": "AM1007",
+        "employee_name": "Kabir Kapoor",
+        "member_name": "Anjali Kapoor",
+        "relationship": "Spouse",
+        "date_of_birth": "1989-08-29",
+        "age": 37,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Wife",
+          "date_of_birth": "29.08.1989",
+          "gender": "F",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 24,
+        "employee_id": "AM1007",
+        "employee_name": "Kabir Kapoor",
+        "member_name": "Rakesh Kapoor",
+        "relationship": "Father-in-law",
+        "date_of_birth": "1958-01-02",
+        "age": 68,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Father-in-law",
+          "date_of_birth": "02.01.1958",
+          "gender": "M",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 25,
+        "employee_id": "AM1008",
+        "employee_name": "Hannah Bose",
+        "member_name": "Hannah Bose",
+        "relationship": "Self",
+        "date_of_birth": "1992-09-09",
+        "age": 34,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Self",
+          "date_of_birth": "1992-09-09",
+          "gender": "Female",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 26,
+        "employee_id": "AM1008",
+        "employee_name": "Hannah Bose",
+        "member_name": "Riya Bose",
+        "relationship": "Daughter",
+        "date_of_birth": "2031-03-15",
+        "age": null,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Daughter",
+          "date_of_birth": "15/03/2031",
+          "gender": "Female",
+          "sum_insured": "300000"
+        },
+        "issues": [
+          "Date of birth 15 Mar 2031 is in the future"
+        ],
+        "notes": []
+      },
+      {
+        "row": 27,
+        "employee_id": "AM1009",
+        "employee_name": "Rohit Sharma",
+        "member_name": "Rohit Sharma",
+        "relationship": "Self",
+        "date_of_birth": "1986-12-30",
+        "age": 39,
+        "gender": "Male",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "SELF",
+          "date_of_birth": "30/12/1986",
+          "gender": "M",
+          "sum_insured": "500000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 28,
+        "employee_id": "AM1009",
+        "employee_name": "Rohit Sharma",
+        "member_name": "Pooja Sharma",
+        "relationship": "Spouse",
+        "date_of_birth": "1988-12-12",
+        "age": 38,
+        "gender": "Female",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "Spouse",
+          "date_of_birth": "12/12/1988",
+          "gender": "F",
+          "sum_insured": "500000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 29,
+        "employee_id": "AM1009",
+        "employee_name": "Rohit Sharma",
+        "member_name": "Kiara Sharma",
+        "relationship": "Daughter",
+        "date_of_birth": "2016-07-01",
+        "age": 10,
+        "gender": "Female",
+        "sum_insured": 500000.0,
+        "raw": {
+          "relationship": "daughter",
+          "date_of_birth": "01/07/2016",
+          "gender": "F",
+          "sum_insured": "500000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 30,
+        "employee_id": "AM1010",
+        "employee_name": "Ayesha Khan",
+        "member_name": "Ayesha Khan",
+        "relationship": "Self",
+        "date_of_birth": "1996-04-19",
+        "age": 30,
+        "gender": "Female",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Self",
+          "date_of_birth": "19/04/1996",
+          "gender": "F",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 31,
+        "employee_id": "AM1010",
+        "employee_name": "Ayesha Khan",
+        "member_name": "Imran Khan",
+        "relationship": "Brother",
+        "date_of_birth": "2001-06-06",
+        "age": 25,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Brother",
+          "date_of_birth": "06/06/2001",
+          "gender": "M",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": []
+      },
+      {
+        "row": 32,
+        "employee_id": "AM1011",
+        "employee_name": "Manoj Verma",
+        "member_name": "Manoj Verma",
+        "relationship": "Self",
+        "date_of_birth": "1983-09-23",
+        "age": 43,
+        "gender": "Male",
+        "sum_insured": 300000.0,
+        "raw": {
+          "relationship": "Self",
+          "date_of_birth": "23/09/1983",
+          "gender": "M",
+          "sum_insured": "300000"
+        },
+        "issues": [],
+        "notes": [
+          "Employee name taken from the Self row"
+        ]
+      }
+    ],
+    "skipped": [
+      {
+        "row": 34,
+        "reason": "No member details, looks like a total or a note",
+        "text": "Total lives · 27"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "level": "ok",
+      "field": "members",
+      "message": "27 members read from sheet “Census”, rows 5 to 32: 11 employees and 16 dependents"
+    },
+    {
+      "level": "warning",
+      "field": "row.12",
+      "message": "Row 12 (Joseph Dsouza): Date of birth missing"
+    },
+    {
+      "level": "warning",
+      "field": "row.14",
+      "message": "Row 14 (Karthik Iyer): Unknown relationship “Spose”"
+    },
+    {
+      "level": "warning",
+      "field": "row.20",
+      "message": "Row 20 (Ira Patel): Duplicate of row 19"
+    },
+    {
+      "level": "warning",
+      "field": "row.26",
+      "message": "Row 26 (Riya Bose): Date of birth 15 Mar 2031 is in the future"
+    },
+    {
+      "level": "info",
+      "field": "row.34",
+      "message": "Row 34 skipped: No member details, looks like a total or a note (Total lives · 27)"
+    }
+  ],
+  "source_rows": [
+    [
+      "Atlas Motors Pvt. Ltd. - Group Health Census (Renewal 2027)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Prepared by HR. Data as on 01/12/2026. Please check DOB before sending to insurer.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "S.No",
+      "Emp Code",
+      "Employee Name",
+      "Name of Member",
+      "Relation",
+      "D.O.B",
+      "Sex",
+      "Sum Insured (Rs)",
+      "Remarks"
+    ],
+    [
+      "1",
+      "AM1001",
+      "Vikram Singh",
+      "Vikram Singh",
+      "SELF",
+      "1984-03-12",
+      "M",
+      "300000",
+      ""
+    ],
+    [
+      "2",
+      "AM1001",
+      "Vikram Singh",
+      "Sunita Singh",
+      "Wife",
+      "21/07/1987",
+      "F",
+      "300000",
+      ""
+    ],
+    [
+      "3",
+      "AM1001",
+      "Vikram Singh",
+      "Arjun Singh",
+      "Son",
+      "05-08-2012",
+      "M",
+      "300000",
+      ""
+    ],
+    [
+      "4",
+      "AM1002",
+      "Neha Gupta",
+      "Neha Gupta",
+      "Employee",
+      "1991-11-02",
+      "Female",
+      "3,00,000",
+      ""
+    ],
+    [
+      "5",
+      "AM1002",
+      "Neha Gupta",
+      "Rahul Gupta",
+      "Husband",
+      "1989-01-30",
+      "Male",
+      "3,00,000",
+      ""
+    ],
+    [
+      "6",
+      "AM1003",
+      "Daniel Dsouza",
+      "Daniel Dsouza",
+      "Self",
+      "14-Feb-1993",
+      "m",
+      "3L",
+      ""
+    ],
+    [
+      "7",
+      "AM1003",
+      "Daniel Dsouza",
+      "Maria Dsouza",
+      "Mother",
+      "09/10/1961",
+      "f",
+      "3L",
+      ""
+    ],
+    [
+      "8",
+      "AM1003",
+      "Daniel Dsouza",
+      "Joseph Dsouza",
+      "Father",
+      "",
+      "M",
+      "3L",
+      "DOB to be shared"
+    ],
+    [
+      "9",
+      "AM1004",
+      "Meera Iyer",
+      "Meera Iyer",
+      "SELF",
+      "1995-06-18",
+      "F",
+      "500000",
+      ""
+    ],
+    [
+      "10",
+      "AM1004",
+      "Meera Iyer",
+      "Karthik Iyer",
+      "Spose",
+      "1994-12-05",
+      "M",
+      "500000",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "11",
+      "AM1005",
+      "Arjun Patel",
+      "Arjun Patel",
+      "Self",
+      "03/04/1990",
+      "Male",
+      "5 Lakhs",
+      ""
+    ],
+    [
+      "12",
+      "AM1005",
+      "Arjun Patel",
+      "Kavita Patel",
+      "Wife",
+      "17/09/1992",
+      "Female",
+      "5 Lakhs",
+      ""
+    ],
+    [
+      "13",
+      "AM1005",
+      "Arjun Patel",
+      "Ishaan Patel",
+      "Son",
+      "22/01/2019",
+      "Male",
+      "5 Lakhs",
+      ""
+    ],
+    [
+      "14",
+      "AM1005",
+      "Arjun Patel",
+      "Ira Patel",
+      "Daughter",
+      "08/06/2022",
+      "Female",
+      "5 Lakhs",
+      ""
+    ],
+    [
+      "15",
+      "AM1005",
+      "Arjun Patel",
+      "Ira Patel",
+      "Daughter",
+      "08/06/2022",
+      "Female",
+      "5 Lakhs",
+      ""
+    ],
+    [
+      "16",
+      "AM1006",
+      "Sofia Lee",
+      "Sofia Lee",
+      "self",
+      "1998-02-27",
+      "F",
+      "300000",
+      "New joiner"
+    ],
+    [
+      "17",
+      "AM1007",
+      "Kabir Kapoor",
+      "Kabir Kapoor",
+      "SELF",
+      "11.05.1987",
+      "M",
+      "300000",
+      ""
+    ],
+    [
+      "18",
+      "AM1007",
+      "Kabir Kapoor",
+      "Anjali Kapoor",
+      "Wife",
+      "29.08.1989",
+      "F",
+      "300000",
+      ""
+    ],
+    [
+      "19",
+      "AM1007",
+      "Kabir Kapoor",
+      "Rakesh Kapoor",
+      "Father-in-law",
+      "02.01.1958",
+      "M",
+      "300000",
+      ""
+    ],
+    [
+      "20",
+      "AM1008",
+      "Hannah Bose",
+      "Hannah Bose",
+      "Self",
+      "1992-09-09",
+      "Female",
+      "300000",
+      ""
+    ],
+    [
+      "21",
+      "AM1008",
+      "Hannah Bose",
+      "Riya Bose",
+      "Daughter",
+      "15/03/2031",
+      "Female",
+      "300000",
+      ""
+    ],
+    [
+      "22",
+      "AM1009",
+      "Rohit Sharma",
+      "Rohit Sharma",
+      "SELF",
+      "30/12/1986",
+      "M",
+      "500000",
+      ""
+    ],
+    [
+      "23",
+      "AM1009",
+      "Rohit Sharma",
+      "Pooja Sharma",
+      "Spouse",
+      "12/12/1988",
+      "F",
+      "500000",
+      ""
+    ],
+    [
+      "24",
+      "AM1009",
+      "Rohit Sharma",
+      "Kiara Sharma",
+      "daughter",
+      "01/07/2016",
+      "F",
+      "500000",
+      ""
+    ],
+    [
+      "25",
+      "AM1010",
+      "Ayesha Khan",
+      "Ayesha Khan",
+      "Self",
+      "19/04/1996",
+      "F",
+      "300000",
+      ""
+    ],
+    [
+      "26",
+      "AM1010",
+      "Ayesha Khan",
+      "Imran Khan",
+      "Brother",
+      "06/06/2001",
+      "M",
+      "300000",
+      "Sibling cover?"
+    ],
+    [
+      "27",
+      "AM1011",
+      "",
+      "Manoj Verma",
+      "Self",
+      "23/09/1983",
+      "M",
+      "300000",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "Total lives",
+      "27",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "time_ms": 6176,
+  "file": {
+    "name": "member-census.xlsx",
+    "kind": "sheet",
+    "mime": "xlsx",
+    "bytes": 7437
+  },
+  "saved_at": "2026-12-16"
+}

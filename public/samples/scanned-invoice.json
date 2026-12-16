@@ -1,0 +1,111 @@
+{
+  "document_type": "invoice",
+  "summary": "Tax invoice from Lantern Events & Catering to Bluepeak Labs LLP for catering and event services.",
+  "method": "vision",
+  "pages": {
+    "total": 1,
+    "read": 1
+  },
+  "usage": {
+    "input_tokens": 1396,
+    "output_tokens": 652
+  },
+  "data": {
+    "invoice_number": "LEC/1189",
+    "invoice_date": "2026-11-28",
+    "due_date": "2026-12-13",
+    "currency": "INR",
+    "place_of_supply": "Rajasthan (08)",
+    "supplier": {
+      "name": "Lantern Events & Catering",
+      "address": "B-42, Okhla Phase II, New Delhi 110020",
+      "gstin": "07AAFFL4321M1Z9"
+    },
+    "buyer": {
+      "name": "Bluepeak Labs LLP",
+      "address": "Sikar Road, Jaipur 302013",
+      "gstin": "08AAJFB9876Q1ZB"
+    },
+    "line_items": [
+      {
+        "description": "Team offsite lunch buffet (per plate)",
+        "hsn_sac": "9963",
+        "quantity": 85.0,
+        "unit_price": 650.0,
+        "amount": 55250.0
+      },
+      {
+        "description": "Evening snacks (per plate)",
+        "hsn_sac": "9963",
+        "quantity": 85.0,
+        "unit_price": 220.0,
+        "amount": 17800.0
+      },
+      {
+        "description": "Sound system rental (per day)",
+        "hsn_sac": "9973",
+        "quantity": 2.0,
+        "unit_price": 4500.0,
+        "amount": 9000.0
+      },
+      {
+        "description": "Decor and venue setup",
+        "hsn_sac": "9985",
+        "quantity": 1.0,
+        "unit_price": 12000.0,
+        "amount": 12000.0
+      }
+    ],
+    "subtotal": 94050.0,
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate_percent": 18.0,
+        "amount": 16929.0
+      }
+    ],
+    "total": 110979.0,
+    "amount_in_words": "Rupees One Lakh Ten Thousand Nine Hundred Seventy Nine Only"
+  },
+  "checks": [
+    {
+      "level": "warning",
+      "field": "line_items.1.amount",
+      "message": "Line 2: 85 × 220 = 18,700, but the invoice says 17,800"
+    },
+    {
+      "level": "ok",
+      "field": "subtotal",
+      "message": "Line amounts add up to the subtotal (94,050)"
+    },
+    {
+      "level": "ok",
+      "field": "total",
+      "message": "Subtotal plus tax equals the total (1,10,979)"
+    },
+    {
+      "level": "ok",
+      "field": "supplier.gstin",
+      "message": "Supplier GSTIN 07AAFFL4321M1Z9 is valid"
+    },
+    {
+      "level": "ok",
+      "field": "buyer.gstin",
+      "message": "Buyer GSTIN 08AAJFB9876Q1ZB is valid"
+    },
+    {
+      "level": "ok",
+      "field": "taxes",
+      "message": "IGST is right for a supply between states"
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "time_ms": 7781,
+  "file": {
+    "name": "scanned-invoice.pdf",
+    "kind": "pdf",
+    "mime": "application/pdf",
+    "bytes": 161245
+  },
+  "saved_at": "2026-12-16"
+}
